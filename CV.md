@@ -4,7 +4,7 @@
 
 **Étudiante en Administration Économique et Sociale (AES)**
 
-- 📍 Sénégal
+- 📍 Podor / Sénégal
 - 📞 Téléphone : 77 247 56 73
 - ✉️ E-mail : gnagnandiaye.ba@unchk.edu.sn
 - 📄 Version PDF : [Télécharger le CV (PDF)](CV-Gnagna-Ndiaye-Ba.pdf)
@@ -25,7 +25,7 @@ Université Numérique Cheikh Hamidou Kane (UNCHK), Sénégal.
 Lycée Elhadji Baba Ndiongue de Podor, Sénégal.
 
 **2021 – 2022 : Brevet de Fin d'Études Moyennes (BFEM)**
-Sénégal.
+CEM Mountaga Ahmadou Tall, Podor, Sénégal.
 
 ## EXPÉRIENCE PROFESSIONNELLE
 
