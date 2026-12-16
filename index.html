@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV en ligne de Gnagna Ndiaye Ba — Étudiante en Administration Économique et Sociale (AES) à l'Université Numérique Cheikh Hamidou Kane (UNCHK).">
+  <title>Gnagna Ndiaye Ba — CV en ligne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Barre d'actions au niveau du CV (masquée à l'impression PDF) -->
+  <div class="cv-toolbar no-print">
+    <div class="cv-toolbar-inner">
+      <span class="toolbar-label">CV en ligne — Gnagna Ndiaye Ba</span>
+      <div class="toolbar-actions">
+        <button type="button" class="btn btn-secondary" id="copy-email-btn" title="Copier l'adresse e-mail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg>
+          <span>Copier e-mail</span>
+        </button>
+        <button type="button" class="btn btn-secondary" id="print-cv-btn" title="Imprimer le CV">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3Zm-3 11H8v-5h8v5Zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2ZM18 3H6v4h12V3Z"/></svg>
+          <span>Imprimer</span>
+        </button>
+        <a href="CV-Gnagna-Ndiaye-Ba.pdf" download="CV-Gnagna-Ndiaye-Ba.pdf" class="btn btn-primary" title="Télécharger le CV au format PDF">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5Zm-7 2h14v2H5v-2Z"/></svg>
+          <span>Télécharger le CV (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feuille de CV (modèle 2 colonnes bordeaux & blanc) -->
+  <main class="cv-sheet">
+    <!-- Colonne gauche (bordeaux) -->
+    <aside class="sidebar">
+      <div class="photo-box">
+        <img id="avatar-img" src="assets/photo.jpg" alt="Photo de Gnagna Ndiaye Ba">
+        <span class="avatar-initials" id="avatar-initials" aria-hidden="true" hidden>GNB</span>
+      </div>
+
+      <section class="side-section">
+        <h2>Profil professionnel</h2>
+        <p class="side-text">
+          Étudiante motivée en première année de Licence en Administration Économique et Sociale (AES) à l'Université Numérique Cheikh Hamidou Kane (UNCHK). Titulaire d'un baccalauréat série L2 obtenu en 2025, je suis sérieuse, organisée et désireuse d'apprendre afin d'acquérir une première expérience professionnelle.
+        </p>
+      </section>
+
+      <hr class="side-divider">
+
+      <section class="side-section">
+        <h2>Compétences</h2>
+        <ul class="side-list">
+          <li>Communication et expression écrite</li>
+          <li>Rédaction de courriers et comptes rendus</li>
+          <li>Notions d'économie et gestion (AES)</li>
+          <li>Classement et suivi de dossiers</li>
+          <li>Maîtrise de la bureautique (Word, Excel, PowerPoint)</li>
+          <li>Outils numériques (Google Workspace, plateforme UNCHK)</li>
+          <li>Capacité d'apprentissage rapide</li>
+          <li>Organisation, rigueur et travail en équipe</li>
+        </ul>
+      </section>
+
+      <hr class="side-divider">
+
+      <section class="side-section">
+        <h2>Langues</h2>
+        <div class="lang-item">
+          <p class="lang-name">Français</p>
+          <div class="lang-bar" aria-hidden="true">
+            <span style="width: 90%"></span>
+          </div>
+          <p class="lang-desc">Langue d'études et de travail</p>
+        </div>
+        <div class="lang-item">
+          <p class="lang-name">Wolof</p>
+          <div class="lang-bar" aria-hidden="true">
+            <span style="width: 100%"></span>
+          </div>
+          <p class="lang-desc">Courant</p>
+        </div>
+        <div class="lang-item">
+          <p class="lang-name">Anglais</p>
+          <div class="lang-bar" aria-hidden="true">
+            <span style="width: 50%"></span>
+          </div>
+          <p class="lang-desc">Niveau scolaire (notions)</p>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Colonne droite (blanche) -->
+    <div class="main-content">
+      <header class="cv-header">
+        <h1 class="cv-name">
+          <span class="first-name">Gnagna Ndiaye</span>
+          <span class="last-name">Ba</span>
+        </h1>
+        <p class="cv-role">Étudiante en Administration Économique et Sociale (AES)</p>
+
+        <ul class="contact-items">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.58 1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg>
+            <a href="tel:+221772475673">77 247 56 73</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2 .01 7Z"/></svg>
+            <a href="mailto:gnagnandiaye.ba@unchk.edu.sn">gnagnandiaye.ba@unchk.edu.sn</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5Z"/></svg>
+            <span>Sénégal</span>
+          </li>
+          <!-- Emplacement LinkedIn (à activer depuis Google Antigravity avec votre URL LinkedIn) :
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" rel="noopener noreferrer">linkedin.com/in/votre-profil</a>
+          </li>
+          -->
+        </ul>
+      </header>
+
+      <hr class="main-divider">
+
+      <section class="main-section">
+        <h2>Formation</h2>
+
+        <article class="entry">
+          <p class="entry-date">2025 – Aujourd'hui</p>
+          <p class="entry-place"><strong>Université Numérique Cheikh Hamidou Kane (UNCHK)</strong> | Sénégal</p>
+          <p class="entry-detail">Licence 1 en Administration Économique et Sociale (AES) — Économie, gestion administrative et sciences sociales.</p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-date">2025</p>
+          <p class="entry-place"><strong>Lycée Elhadji Baba Ndiongue</strong> | Podor, Sénégal</p>
+          <p class="entry-detail">Baccalauréat – Série L2 (Lettres et Sciences Humaines).</p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-date">2021 – 2022</p>
+          <p class="entry-place"><strong>Brevet de Fin d'Études Moyennes (BFEM)</strong> | Sénégal</p>
+          <p class="entry-detail">Diplôme national obtenu au terme du cycle moyen.</p>
+        </article>
+      </section>
+
+      <hr class="main-divider">
+
+      <section class="main-section">
+        <h2>Parcours professionnel</h2>
+
+        <article class="entry">
+          <p class="entry-date">Actuellement</p>
+          <p class="entry-place"><strong>Débutante — À la recherche d'une première expérience</strong> | Sénégal</p>
+          <p class="entry-subtitle">Stage d'initiation ou d'observation / Appui administratif</p>
+          <ul class="entry-bullets">
+            <li>Mise en pratique des bases acquises en Licence 1 AES (administration, économie et organisation).</li>
+            <li>Soutien aux tâches administratives et de secrétariat : rédaction de courriers, saisie de documents, classement et suivi de dossiers.</li>
+            <li>Engagement sérieux et ponctuel au sein d'une équipe pour développer de nouvelles compétences sur le terrain.</li>
+          </ul>
+        </article>
+      </section>
+
+      <hr class="main-divider">
+
+      <section class="main-section">
+        <h2>Atouts &amp; disponibilité</h2>
+        <ul class="entry-bullets">
+          <li>Autonomie et maîtrise des outils numériques acquises en formation à distance (UNCHK)</li>
+          <li>Disponible pour un premier stage, une mission d'appui administratif ou un emploi étudiant</li>
+        </ul>
+      </section>
+
+      <!--
+      Section Centres d'intérêt prête à être activée via Google Antigravity :
+      <hr class="main-divider">
+      <section class="main-section">
+        <h2>Centres d'intérêt</h2>
+        <ul class="entry-bullets">
+          <li>Lecture</li>
+          <li>Engagement associatif</li>
+        </ul>
+      </section>
+      -->
+    </div>
+  </main>
+
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
